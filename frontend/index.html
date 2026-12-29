@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Python Control Dashboard</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body><div class="layout"><aside class="sidebar"><div class="brand"><b class="mark">P</b> Python Control</div>
+<nav><a class="active" href="/">▦ <span data-i18n="overview">Overview</span></a><a href="/docs">⌘ API Docs</a></nav>
+<div class="side-note">PHASE 1 · FOUNDATION</div></aside><main class="main">
+<header class="top"><div><small data-i18n="workspace">WORKSPACE</small><h1 data-i18n="overview">Overview</h1></div>
+<div class="actions"><button id="themeBtn">◐ <span data-i18n="theme">Theme</span></button><button id="langBtn">VI / EN</button><button class="primary" id="loginBtn" data-i18n="signIn">Sign in</button></div></header>
+<section class="hero"><div><small>CONTROL CENTER</small><h2 data-i18n="welcome">Your Python workspace, at a glance.</h2>
+<p data-i18n="welcomeSub">Phase 1 foundation is ready. Sign in to load your dashboard.</p></div><span class="pill"><i></i><span id="apiStatus">Checking API…</span></span></section>
+<section class="cards"><article><small data-i18n="api">API STATUS</small><strong id="metricApi">—</strong><p data-i18n="health">Health endpoint</p></article>
+<article><small data-i18n="tasks">TOTAL TASKS</small><strong>0</strong><p data-i18n="phase2">Available in Phase 2</p></article>
+<article><small data-i18n="running">RUNNING</small><strong>0</strong><p data-i18n="phase2">Available in Phase 2</p></article>
+<article><small data-i18n="failed">FAILED</small><strong>0</strong><p data-i18n="phase2">Available in Phase 2</p></article></section>
+<section class="panels"><article class="panel"><small>SYSTEM</small><h3 data-i18n="quick">Quick start</h3>
+<div class="item"><b>FastAPI</b><span data-i18n="fastapi">Backend API is running.</span><em>✓</em></div>
+<div class="item"><b>SQLite</b><span data-i18n="sqlite">Local database initialized.</span><em>✓</em></div>
+<div class="item"><b>JWT Auth</b><span data-i18n="jwt">Secure registration and login.</span><em>✓</em></div></article>
+<article class="panel"><small data-i18n="account">ACCOUNT</small><h3 data-i18n="session">Your session</h3><p id="sessionText" data-i18n="notSigned">You are not signed in.</p>
+<button class="primary full" id="accountAction" data-i18n="create">Create account / Sign in</button><button class="full hidden" id="logoutBtn" data-i18n="logout">Sign out</button>
+<p class="hint" data-i18n="security">Keep your secret key private and use a unique password.</p></article></section>
+<footer>Python Control Dashboard · Phase 1</footer></main></div><script src="/static/js/app.js"></script></body></html>
