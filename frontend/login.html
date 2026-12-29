@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Account · Python Control</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body class="auth-page"><main class="auth"><a href="/" data-i18n="back">← Back to dashboard</a><div class="brand"><b class="mark">P</b> Python Control</div>
+<small>ACCOUNT ACCESS</small><h1 data-i18n="welcomeBack">Welcome back</h1><p data-i18n="authIntro">Create an account or sign in to continue.</p>
+<div class="tabs"><button id="loginTab" class="selected" data-i18n="signIn">Sign in</button><button id="registerTab" data-i18n="register">Register</button></div>
+<form id="authForm"><label>Email</label><input id="email" type="email" required autocomplete="email" placeholder="you@example.com">
+<label data-i18n="password">Password</label><input id="password" type="password" minlength="10" required autocomplete="current-password" placeholder="At least 10 characters">
+<button class="primary full" id="submitBtn" type="submit" data-i18n="signIn">Sign in</button><div id="notice" role="status"></div></form>
+<div class="actions auth-actions"><button id="themeBtn">◐ <span data-i18n="theme">Theme</span></button><button id="langBtn">VI / EN</button></div></main><script src="/static/js/app.js"></script></body></html>
